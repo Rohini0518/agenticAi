@@ -1,0 +1,29 @@
+[project]
+name = "nit-ai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rohini0518", email = "rohinipolina0518@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "boto3>=1.44.3",
+    "dotenv>=0.9.9",
+    "httpx>=0.28.1",
+    "langchain>=1.5.0",
+    "langchain-groq>=1.2.1",
+    "langchain-openai>=1.7.4",
+    "langfuse>=5.2.0",
+    "langgraph>=1.2.20",
+    "langgraph-checkpoint-aws>=1.2.7",
+    "python-dotenv>=1.2.4",
+    "tavily>=1.1.0",
+]
+
+[project.scripts]
+nit-ai = "nit_ai:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
